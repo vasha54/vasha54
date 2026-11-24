@@ -8,9 +8,9 @@ Matanzas, Cuba | Remote with full availability for virtual client meetings
 
 ## Professional Profile
 
-Functional analyst and Odoo developer with over **3 years of experience** in complete implementations of Odoo Community Edition (versions 12 to 18). I cover the whole project lifecycle: **requirements gathering, business process mapping, configuration, and full custom development of multi-module suites** (from 14 to 400+ installable addons per project). Proven leadership in coordinating delivery teams, managing deadlines, scope, and handoff between functional configuration and development, with direct client communication.
+Functional analyst and Odoo developer with over **3 years of experience** in complete implementations of Odoo Community Edition (versions 12 to 19). I cover the whole project lifecycle: **requirements gathering, business process mapping, configuration, and full custom development of multi-module suites** (from 14 to 400+ installable addons per project). Proven leadership in coordinating delivery teams, managing deadlines, scope, and handoff between functional configuration and development, with direct client communication.
 
-Real production deployments include [Serena Care](https://serenacare.idoopprod.com/odoo) (care management for nursing homes), [Das-Cortez](https://das-cortez.idoopprod.com/) (multi-branch restaurant chain), **Provea** (national economic actors registry), **APN Pilates** (gym/wellness chain), and **SisCost** (printing industry). Strong technical foundation — Python, PostgreSQL, OWL/JavaScript, REST APIs — to accurately define the boundary between functional configuration and custom development.
+Real production deployments include [Serena Care](https://serenacare.idoopprod.com/odoo) (care management for nursing homes), [Das-Cortez](https://das-cortez.idoopprod.com/) (multi-branch restaurant chain), [Ishiro Sushi](https://ishiro-sushi.swarmws02.qa.idooproject.com/odoo) (restaurant & mobile ordering), **Provea** (national economic actors registry), **APN Pilates** (gym/wellness chain), and **SisCost** (printing industry). Strong technical foundation — Python, PostgreSQL, OWL/JavaScript, REST APIs — to accurately define the boundary between functional configuration and custom development.
 
 ## Key Skills
 
@@ -24,10 +24,10 @@ Real production deployments include [Serena Care](https://serenacare.idoopprod.c
 **Odoo Technical Development**
 
 - Design and implementation of complete custom module suites: models, views, wizards, security (ACL/record rules), cron jobs, QWeb reports.
-- REST/JSON APIs with **JWT (PyJWT)** and **OAuth2 (Google)** authentication, OpenAPI 3.0 + Swagger UI, JSON-RPC.
+- REST/JSON APIs with **JWT (PyJWT)** and **OAuth2 (Google/Apple)** authentication, OpenAPI 3.0 + Swagger UI, JSON-RPC.
 - Frontend with **OWL 2 components (ESM)**, Chart.js, SCSS theming, dashboards.
-- External integrations: **Firebase Cloud Messaging** (push), **Stripe** webhooks, Google OAuth, SMTP, QR codes.
-- **ETL and data migration** from legacy ERPs (SQL Server via ODBC/pyodbc), idempotent mass data loading (40,000+ records).
+- External integrations: **Firebase Cloud Messaging** (push), **Stripe** webhooks, Google/Apple OAuth2, reCAPTCHA, SMTP, QR codes.
+- **ETL and data migration** from legacy ERPs (SQL Server via ODBC/pyodbc, Versat/Sarasola), idempotent mass data loading (40,000+ records).
 
 **Industry Experience**
 
@@ -56,13 +56,13 @@ Real production deployments include [Serena Care](https://serenacare.idoopprod.c
 
 ### Functional Analyst and Odoo Developer — Desoft / Idoo Group
 
-_2023 – Present (3+ years)_
+_2024 – Present (3+ years in Odoo)_
 
-- Implementation of enterprise solutions on **Odoo Community Edition** (versions 12 to 18), covering the full cycle: requirements gathering, configuration, customization, testing, and production deployment.
+- Implementation of enterprise solutions on **Odoo Community Edition** (versions 12 to 19), covering the full cycle: requirements gathering, configuration, customization, testing, and production deployment.
 - Design and development of complete custom suites (14 to 400+ addons per project) for clients in restaurants, real estate, wellness, printing, and government sectors.
 - Correction of non-conformities and adaptation of modules to each client's specific needs.
 - Direct coordination with clients for scope definition, progress presentations, and negotiation of adjustments.
-- Real production deployments: [Serena Care](https://serenacare.idoopprod.com/odoo), [Das-Cortez](https://das-cortez.idoopprod.com/), Provea, APN Pilates, SisCost.
+- Real production deployments: [Serena Care](https://serenacare.idoopprod.com/odoo), [Das-Cortez](https://das-cortez.idoopprod.com/), Ishiro Sushi, Provea, APN Pilates, SisCost.
 - Work with Python, PostgreSQL, OWL/JavaScript, and Docker as core technologies.
 
 **Highlighted Projects with Odoo EC**
@@ -100,6 +100,16 @@ _2023 – Present (3+ years)_
 - Firebase Cloud Messaging, Google OAuth2 registration (Fernet-encrypted secret), loyalty points, memberships, class booking/attendance with QR and absence automation.
 - OWL dashboards with Chart.js KPI widgets, SCSS corporate theme, Docker Compose (Odoo 18 + PostgreSQL 17), GitHub Actions CI/CD.
 
+### Ishiro Sushi — Restaurant & mobile ordering platform (Odoo 19 CE)
+
+- [Deployment](https://ishiro-sushi.swarmws02.qa.idooproject.com/odoo)
+- **Full-stack Odoo 19 solution**: suite of **26 custom `apn_*` addons** plus supporting modules (`base_multi_company`, `product_multi_company`, `web_responsive`) covering catalog, sales, loyalty, promotions, notifications, signup, and mobile API integration.
+- **REST API (apn_api):** ~140 HTTP routes under `/api_ishiro/v1/` with JWT/PyJWT authentication, Swagger/OpenAPI assets, and controllers for auth (Google/Apple), branches, products, loyalty, memberships, orders, incidents, gifts, reviews, and mobile app versioning.
+- **Mobile & customer flows:** Google OAuth2 and Apple authentication, reCAPTCHA-protected signup, account activation/password reset workflows, privacy notice, referral program, loyalty points, promotions, product complements, favorites/reviews, and branch operating zones with geolocation.
+- **Sales & operations:** QR order support (`qrcode`/Pillow), sale incidents, gifts, order reviews, branch/company rules, multi-company product visibility, Stripe payment provider integration, and Firebase Cloud Messaging notifications.
+- **Backoffice & UX:** OWL/JavaScript dashboard components in `apn_suite`, Chart.js-based widgets in `apn_charts`, SCSS corporate theme, responsive backend/frontend assets.
+- **DevOps:** Dockerized environment with **Odoo 19 + PostgreSQL 17**, custom Dockerfile (PyJWT, cryptography, Stripe, Firebase Admin, qrcode, Pillow, openpyxl), Makefile targets for development, deployment, module scaffolding, and translation export.
+
 ### SisCost PoliGraph — Printing industry integral system (Odoo 18 CE)
 
 - Suite of **22 interconnected addons** (~7,000 lines of Python) covering the full shop cycle: sales, technical card, production costs, HR, inventory, MRP, accounting.
@@ -128,12 +138,12 @@ _2008 – 2013_
 ## Technical Skills
 
 Languages: Python · JavaScript (ESM) · PHP · SQL · C++ · Java  
-Frameworks: Odoo 12–18 · Django · OWL 2 · Qt · Moodle API · Blazor  
+Frameworks: Odoo 12–19 · Django · OWL 2 · Qt · Moodle API · Blazor  
 Frontend: OWL components · Chart.js · SCSS/CSS · QWeb · React  
 Databases: PostgreSQL · MySQL · SQLite · SQL Server (ODBC)  
-APIs: REST/JSON · JWT (PyJWT) · OAuth2 (Google) · OpenAPI/Swagger · Firebase · Stripe · JSON-RPC  
+APIs: REST/JSON · JWT (PyJWT) · OAuth2 (Google/Apple) · OpenAPI/Swagger · Firebase · Stripe · JSON-RPC · reCAPTCHA  
 Tools: Docker / Docker Compose · Git · GitHub Actions · Linux (systemd) · Agile methodologies  
-Other: ETL and data migration · RBAC · record rules · QR codes · XLSX reports · OCA modules
+Other: ETL and data migration · RBAC · record rules · QR codes · XLSX reports · OCA modules · Fernet encryption
 
 ## Relevant Certifications
 
@@ -144,6 +154,10 @@ Other: ETL and data migration · RBAC · record rules · QR codes · XLSX report
 - Python Developer – SoloLearn (2023)
 - JavaScript Intermediate – SoloLearn (2026)
 - Data Analytics with AI – SoloLearn (2026)
+- Agentic Workflows – SoloLearn (2026)
+- Vibe Coding – SoloLearn (2026)
+- Prompt Engineering – SoloLearn (2025)
+- Java Intermediate – SoloLearn (2026)
 
 ## Languages
 

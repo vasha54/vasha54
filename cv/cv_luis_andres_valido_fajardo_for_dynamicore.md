@@ -29,6 +29,12 @@ Software developer with over 10 years of experience designing and implementing w
 - Integration of SQLite database and user access control.
 - Use of JavaScript for the interface and Python for backend services.
 
+### Provea — Economic Actors Registry Platform (Odoo 18 CE)
+- National registry of 40,852 Cuban companies loaded from 336 XML files (~563k lines), with hierarchical classifiers up to 7 levels.
+- Public REST API (~63 endpoints) with OpenAPI 3.0/Swagger UI, JSON-RPC gateway, and a React SPA served by Odoo.
+- Business-opportunity detection engine using Jaro-Winkler and Levenshtein product similarity plus territorial proximity to generate valued CRM leads.
+- Cascading security with four roles, record rules by assigned company, and OWL/Chart.js statistics dashboards.
+
 ---
 
 ## Work Experience
@@ -36,9 +42,10 @@ Software developer with over 10 years of experience designing and implementing w
 ### Backend Developer — Desoft / Idoo Group  
 *2024 – Present*
 
-- Development of enterprise solutions on Odoo, implementing custom functionalities and correcting non-conformities.
+- Development of enterprise solutions on Odoo (versions 12 to 19), implementing custom functionalities and correcting non-conformities.
 - Integration of modules for business process management.
 - Working with Python and PostgreSQL in the applications' backend.
+- Live deployments include Provea (national economic actors registry) and Ishiro Sushi (restaurant and mobile ordering platform).
 
 ### Full Stack Developer — University of Matanzas  
 *2016 – 2024*
@@ -75,10 +82,10 @@ Software developer with over 10 years of experience designing and implementing w
 ## Technical Skills
 
 Languages: Python · JavaScript · PHP · SQL · C++ · Java   
-Frameworks: Django · Odoo · Qt · Moodle API  
+Frameworks: Django · Odoo 12–19 · Qt · Moodle API  
 Databases: PostgreSQL · MySQL · SQLite  
-Tools: Git · Version control · Agile methodologies  
-Other: REST APIs · MVC Architecture · SCADA · Access control
+Tools: Git · Docker · GitHub Actions · Version control · Agile methodologies  
+Other: REST APIs · JWT · MVC Architecture · SCADA · Access control
 
 ---
 
@@ -86,6 +93,12 @@ Other: REST APIs · MVC Architecture · SCADA · Access control
 
 - Python for Finance – SoloLearn (2021)
 - SQL Intermediate – SoloLearn (2026)
+- Prompt Engineering – SoloLearn (2025)
+- Java Intermediate – SoloLearn (2026)
+- JavaScript Intermediate – SoloLearn (2026)
+- Agentic Workflows – SoloLearn (2026)
+- Vibe Coding – SoloLearn (2026)
+- Data Analytics with AI – SoloLearn (2026)
 - Python for Data Science – SoloLearn (2021)
 - Data Science with Python – SoloLearn (2020)
 - Python Developer – SoloLearn (2023)

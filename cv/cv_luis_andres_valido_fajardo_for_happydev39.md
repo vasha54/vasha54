@@ -48,6 +48,18 @@ Software developer with over 10 years of experience designing and implementing w
 - Created a containerized development environment using **Docker**, demonstrating skills in modern DevOps practices and environment reproducibility.
 - Authored comprehensive technical documentation in Spanish, guiding users through the installation, configuration, and troubleshooting of the custom modules
 
+### Ishiro Sushi — Odoo 19 Restaurant & Mobile Ordering Platform (`ishiro_sushi`)
+- Built a **full-stack Odoo 19** solution as a suite of **26 custom `apn_*` addons** covering catalog, sales, loyalty, promotions, notifications, signup, and mobile API integration.
+- **REST API (apn_api):** ~140 routes under `/api_ishiro/v1/` with JWT/PyJWT authentication, Swagger/OpenAPI docs, and controllers for auth, branches, products, loyalty, orders, reviews, and app versioning.
+- **Customer and mobile flows:** Google/Apple OAuth2 signup, reCAPTCHA validation, account activation and password reset, referral and loyalty programs, favorites/reviews, and branch geolocation.
+- **Sales and operations:** QR-based orders, sale incidents, gifts, multi-company product rules, **Stripe** payments, and **Firebase Cloud Messaging** push notifications.
+- **Backoffice and UX:** OWL/JavaScript dashboards, Chart.js widgets in `apn_charts`, SCSS corporate theme, and responsive backend/frontend assets.
+- **DevOps:** Docker Compose with **Odoo 19 + PostgreSQL 17**, custom Dockerfile, and Makefile targets for development, deployment, and translation export.
+
+### Provea — Economic Actors Registry Platform (Odoo 18 CE)
+- National registry of **40,852 Cuban companies** with hierarchical classifiers up to 7 levels and a public **REST API (~63 endpoints)** with OpenAPI 3.0/Swagger UI.
+- Business-opportunity detection engine combining Jaro-Winkler and Levenshtein product similarity with territorial proximity to generate valued CRM leads.
+
 ---
 
 ## Work Experience
@@ -55,10 +67,10 @@ Software developer with over 10 years of experience designing and implementing w
 ### Backend Developer — **Desoft / Idoo Group**  
 *2024 – Present*
 
-- Development of enterprise solutions on **Odoo** (versions 12 to 18), implementing custom functionalities and correcting non-conformities.
+- Development of enterprise solutions on **Odoo** (versions 12 to 19), implementing custom functionalities and correcting non-conformities.
 - Integration of modules for business process management.
 - Working with **Python** and **PostgreSQL** in the applications' backend.
-- Live deployments for clients such as [Serena Care](https://serenacare.idooprod.com/odoo) and [Das-Cortez](https://das-cortez.idooprod.com/).
+- Live deployments for clients such as [Serena Care](https://serenacare.idooprod.com/odoo), [Das-Cortez](https://das-cortez.idooprod.com/), and [Ishiro Sushi](https://ishiro-sushi.swarmws02.qa.idooproject.com/odoo).
 
 ### Full Stack Developer — **University of Matanzas**  
 *2016 – 2024*
@@ -96,16 +108,22 @@ Software developer with over 10 years of experience designing and implementing w
 ## Technical Skills
 
 **Languages:** Python · JavaScript · PHP · SQL · C++ · Java · C#  
-**Frameworks:** Django · Odoo · Qt · Moodle API · ASP.NET Core · Blazor  
+**Frameworks:** Django · Odoo 12–19 · Qt · Moodle API · ASP.NET Core · Blazor  
 **Databases:** PostgreSQL · MySQL · SQLite · MariaDB  
 **Tools:** Git · GitHub Actions · Docker · Bash scripting  
-**Other:** REST APIs · MVC Architecture · SCADA · Access control · Agile methodologies
+**Other:** REST APIs · JWT/PyJWT · Apple OAuth2 · reCAPTCHA · MVC Architecture · SCADA · Access control · Agile methodologies
 
 ---
 
 ## Relevant Certifications
 
 - **SQL Intermediate** – SoloLearn (2026)
+- **Prompt Engineering** – SoloLearn (2025)
+- **Java Intermediate** – SoloLearn (2026)
+- **JavaScript Intermediate** – SoloLearn (2026)
+- **Agentic Workflows** – SoloLearn (2026)
+- **Vibe Coding** – SoloLearn (2026)
+- **Data Analytics with AI** – SoloLearn (2026)
 - **Python Developer** – SoloLearn (2023)
 - **Python for Finance** – SoloLearn (2021)
 - **Python for Data Science** – SoloLearn (2021)
