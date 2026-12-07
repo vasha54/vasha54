@@ -75,6 +75,8 @@
 - **2026** - Project Planning with AI - [Certificate CC-S2XHLBRG](https://api2.sololearn.com/v2/certificates/CC-S2XHLBRG/image/png?t=639306012857036601)
 - **2026** - Bias Detection and Mitigation in AI Systems - [Certificate CC-WJSGIM4A](https://api2.sololearn.com/v2/certificates/CC-WJSGIM4A/image/png?t=639310247021205217)
 - **2026** - AI-Powered Product & UX - [Certificate CC-3CTGQOWO](https://api2.sololearn.com/v2/certificates/CC-3CTGQOWO/image/png?t=639314634541628334)
+- **2026** - Write with AI - [Certificate CC-JOBIAJQL](https://api2.sololearn.com/v2/certificates/CC-JOBIAJQL/image/png?t=639318524602737697)
+- **2026** - Think Creatively with AI - [Certificate CC-OB3NZU3N](https://api2.sololearn.com/v2/certificates/CC-OB3NZU3N/image/png?t=639322399913162829)
 
 ### Other Courses
 
