@@ -528,7 +528,7 @@ Two bronze medals, an equal number of silver medals, and six gold medals.
 - [Cristhian Ernesto Lugo Dorta](https://github.com/CELD07)
 - [Zaniel García Orihuela](https://github.com/zagaro08)
 
-#### UCI Programming Cup for Pre-University}
+#### UCI Programming Cup for Pre-University
 
 Two mentions, six bronze medals, 12 silver medals, and five gold medals.
 
