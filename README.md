@@ -517,6 +517,8 @@ _Additionally, I have solid knowledge of Java applied to online judge environmen
 
 **2023** _Acknowledgment_. Competitive programming coach, Matanzas, Vocational Preuniversity Institute of Exact Sciences _Carlos Marx_.
 
+**2026** _Acknowledgment_. Competitive programming coach, Matanzas, Vocational Preuniversity Institute of Exact Sciences _Carlos Marx_.
+
 ## Competitive Programming Coach
 
 #### IPVCE Regional Cup
@@ -539,13 +541,15 @@ One silver medal.
 
 #### Cuban Computer Science Olympiad}
 
-16 bronze medals, six silver medals, and six gold medals. Fourteen students
+19 bronze medals, 10 silver medals, and 8 gold medals. 18 students
 were promoted to the national pre-selection. 12 students were awarded a
 university degree directly based on competition results.
 
 - [Cristhian Ernesto Lugo Dorta](https://github.com/CELD07)
 - [César Raúl Luis González](https://github.com/CesarRaulGH)
 - [Zaniel García Orihuela](https://github.com/zagaro08)
+- [Ronelvys Fuentes Sanchez](https://github.com/)
+- [Gilberto Arencibia González](https://github.com/)
 
 #### Ibero-American Olympiad in Informatics
 
@@ -554,12 +558,14 @@ Three mentions, one bronze, and three silver. 6 students participated in this ev
 - [Cristhian Ernesto Lugo Dorta](https://github.com/CELD07)
 - [César Raúl Luis González](https://github.com/CesarRaulGH)
 - [Zaniel García Orihuela](https://github.com/zagaro08)
+- [Ronelvys Fuentes Sanchez](https://github.com/)
 
 #### International Olympiad in Informatics
 
-One student participated in this event
+Two student participated in this event
 
 - [Cristhian Ernesto Lugo Dorta](https://github.com/CELD07)
+- [Zaniel García Orihuela](https://github.com/zagaro08)
 
 #### ICPC Qualifier
 
@@ -569,7 +575,7 @@ Three bronze medals and one gold medal in the pre-university team division.
 - [César Raúl Luis González](https://github.com/CesarRaulGH)
 - [Zaniel García Orihuela](https://github.com/zagaro08)
 
-#### ICPC Caribbean Regional Final}
+#### ICPC Caribbean Regional Final
 
 One team qualified for this stage of the event.
 
