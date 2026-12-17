@@ -77,6 +77,8 @@
 - **2026** - AI-Powered Product & UX - [Certificate CC-3CTGQOWO](https://api2.sololearn.com/v2/certificates/CC-3CTGQOWO/image/png?t=639314634541628334)
 - **2026** - Write with AI - [Certificate CC-JOBIAJQL](https://api2.sololearn.com/v2/certificates/CC-JOBIAJQL/image/png?t=639318524602737697)
 - **2026** - Think Creatively with AI - [Certificate CC-OB3NZU3N](https://api2.sololearn.com/v2/certificates/CC-OB3NZU3N/image/png?t=639322399913162829)
+- **2026** - Introduction to LLMs - [Certificate CC-QKL8ARHH](https://api2.sololearn.com/v2/certificates/CC-QKL8ARHH/image/png?t=639326280692077147)
+- **2026** - Data Literacy with AI - [Certificate CC-GAP7HBH5](https://api2.sololearn.com/v2/certificates/CC-GAP7HBH5/image/png?t=639331084539509078)
 
 ### Other Courses
 
