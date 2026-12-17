@@ -539,7 +539,7 @@ Two mentions, six bronze medals, 12 silver medals, and five gold medals.
 
 One silver medal.
 
-#### Cuban Computer Science Olympiad}
+#### Cuban Computer Science Olympiad
 
 19 bronze medals, 10 silver medals, and 8 gold medals. 18 students
 were promoted to the national pre-selection. 12 students were awarded a
