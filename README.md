@@ -549,7 +549,7 @@ university degree directly based on competition results.
 - [César Raúl Luis González](https://github.com/CesarRaulGH)
 - [Zaniel García Orihuela](https://github.com/zagaro08)
 - [Ronelvys Fuentes Sanchez](https://github.com/)
-- [Gilberto Arencibia González](https://github.com/)
+- [Gilberto Arencibia González](https://github.com/kpt0690)
 
 #### Ibero-American Olympiad in Informatics
 
